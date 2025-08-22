@@ -1,0 +1,54 @@
+body {
+  background-color: hsl(0, 0%, 8%);
+}
+
+.container {
+  background: hsl(0, 0%, 12%);
+  width: 20%;
+  margin: auto;
+  padding: 30px;
+  border-radius: 20px;
+  top: 40%;
+  height: auto;
+  margin-top: 200px;
+}
+
+img {
+  position: relative;
+  left: 50%;
+  margin: auto;
+  transform: translateX(-50%);
+  width: 100px;
+  border-radius: 100px;
+}
+
+.subcontainer {
+  text-align: center;
+}
+
+.name,
+h3 {
+  line-height: 10px;
+}
+
+.name,
+h4 {
+  color: white;
+  margin-top: 7px;
+}
+
+h3 {
+  color: hsl(74, 94%, 57%);
+  font-size: 17px;
+}
+
+p {
+  color: white;
+  text-align: center;
+  line-height: 70px;
+  background-color: hsl(0, 0%, 20%);
+  border-radius: 10px;
+}
+.items:hover {
+  background-color: blueviolet;
+}
